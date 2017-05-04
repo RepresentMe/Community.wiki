@@ -1,1 +1,3 @@
-Welcome to the Community wiki!
+* [Communications & messaging](comms)
+* [Tech](tech)
+* [Helping out](help)
