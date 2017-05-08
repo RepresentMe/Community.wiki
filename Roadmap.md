@@ -14,7 +14,10 @@ Only what is required to place widgets in media / blogs, and support functionali
 
 # ReactNext
 Target users: Everyone
-* survey builder
+* GOAL: rebuild **Angular** front end in react
+* Surveys
+** survey builder
+** survey
 
 # Angular
 Target users: group admins, people who want access to data
