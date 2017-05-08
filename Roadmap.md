@@ -22,6 +22,9 @@ Target users: Everyone
 1. Account mgmt
 1. Topics
 1. Groups
+1. People
+1. Local
+
 
 
 # Angular
