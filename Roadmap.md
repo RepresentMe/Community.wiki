@@ -9,7 +9,7 @@ Here's the quick & dirty overview of the Represent roadmap, and how the key part
 # Chatbot
 Target users:
 
-# ReactLite
+# ReactLite -- [repo](https://github.com/RepresentMe/ReactLite) / [https://open.represent.me/](https://open.represent.me/)
 Target users:
 Only what is required to place widgets in media / blogs, and support functionality in chatbot
 * og tags, sharing
@@ -31,7 +31,7 @@ Target users: Everyone
 
 
 
-# Angular
+# Angular -- [https://app.represent.me/](https://app.represent.me/)
 Target users: group admins, people who want access to data
 * bug fixes
 * will be retired as we migrated over to **ReactNext**
