@@ -16,8 +16,8 @@ Only what is required to place widgets in media / blogs, and support functionali
 Target users: Everyone
 * GOAL: rebuild **Angular** front end in react
 * Surveys
-** survey builder
-** survey
+ * survey builder
+ * survey
 
 # Angular
 Target users: group admins, people who want access to data
